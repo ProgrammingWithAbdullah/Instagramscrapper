@@ -4,9 +4,9 @@
   "private": true,
   "description": "Local dashboard that pulls public Instagram posts/Reels for a curated list of accounts (via Meta's Business Discovery API) and ranks them by engagement, with Gemini-generated content breakdowns.",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "sync": "node scripts/sync.js",
     "seed": "node scripts/seed-accounts.js"
   },
