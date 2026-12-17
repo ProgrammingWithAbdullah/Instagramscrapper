@@ -6,3 +6,8 @@ out/
 npm-debug.log*
 .DS_Store
 *.log
+
+# Keep secrets and local editor settings out of git
+.env.*
+!.env.example
+.vscode/
